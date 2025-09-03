@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FreshHub</title>
+
+    <link rel="icon" type="image/icon" href="image/favicon.PNG" />
+
+    <!--Code for font awesome-->
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <!--Code for font awesome-->
+
+    <!--Code for linking css-->
+    <link rel="stylesheet" href="style.css" />
+    <!--Code for linking css-->
+  </head>
+  <body>
+    <!--Heading Section-->
+    <header class="header">
+      <a href="#" class="logo">
+        <i class="fa fa-shopping-basket"></i>Grocery
+      </a>
+
+      <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#products">Produsts</a>
+        <a href="#categories">Categories</a>
+        <a href="#review">Review</a>
+        <a href="#blogs">Blogs</a>
+      </nav>
+
+      <div class="icons">
+        <div class="fa fa-bars" id="menu-btn"></div>
+        <div class="fa fa-search" id="search-btn"></div>
+        <div class="fa fa-shopping-cart" id="cart-btn"></div>
+        <div class="fa fa-user" id="login-btn"></div>
+      </div>
+
+      <form class="search-form">
+        <input type="search" id="search-box" placeholder="Search Here...." />
+        <label for="search-box" class="fa fa-search"></label>
+      </form>
+
+      <div class="shopping-cart">
+        <div class="box">
+          <i class="fa fa-trash"></i>
+          <img src="image/cart-img-1.png" />
+          <div class="content">
+            <h3>Watermelon</h3>
+            <span class="price">$5.99</span>
+            <span class="quantity">Qty : 1</span>
+          </div>
+        </div>
+
+        <div class="box">
+          <i class="fa fa-trash"></i>
+          <img src="image/cart-img-2.png" />
+          <div class="content">
+            <h3>Onion</h3>
+            <span class="price">$4.99</span>
+            <span class="quantity">Qty : 2</span>
+          </div>
+        </div>
+
+        <div class="box">
+          <i class="fa fa-trash"></i>
+          <img src="image/cart-img-3.png" />
+          <div class="content">
+            <h3>Ginger</h3>
+            <span class="price">$7.99</span>
+            <span class="quantity">Qty : 3</span>
+          </div>
+        </div>
+
+        <div class="total">total : $18.97/-</div>
+        <a href="#" class="btn">Checkout</a>
+      </div>
+
+      <form action="#" class="login-form">
+        <h3>Login Now</h3>
+        <input type="email" placeholder="Your Email" class="box" />
+        <input type="password" placeholder="Your Password" class="box" />
+
+        <p>Forget Your Password <a href="#">Click Here</a></p>
+        <p>Dont't Have An Account <a href="#">Create Now</a></p>
+
+        <input type="submit" value="Login Now" class="btn" />
+      </form>
+    </header>
+    <!--Heading section-->
+
+    <!--Banner section-->
+    <section class="home" id="home">
+      <div class="content">
+        <h3>Fresh And <span>Organic</span> Products For You</h3>
+        <p>
+          This Website is designed by Komal Raza so that Everyone can shop any
+          thing from this website so that eat healthy and stay healthy.
+        </p>
+
+        <a href="#" class="btn">Shop Now</a>
+      </div>
+    </section>
+
+    <!--Banner section-->
+
+    <!--Features section-->
+    <section class="features" id="features">
+      <h1 class="heading">Our <span>Features</span></h1>
+
+      <div class="box-container">
+        <div class="box">
+          <img src="image/feature-img-1.png" />
+          <h3>Fresh And Organic</h3>
+
+          <p>
+            Fresh Fruits , Vegetables , Meat & Seafood like Mutton, Beef,
+            Chicken and Fish. Everything is available. Stay Healthy, Eat
+            Healthy.
+          </p>
+
+          <a href="#" class="btn">Read More</a>
+        </div>
+
+        <div class="box">
+          <img src="image/feature-img-2.png" />
+          <h3>Fast And Free Delivery</h3>
+
+          <p>
+            FreshHub makes shopping easier and more convenient than ever. All
+            you products deliver at your home. Best exprience guranted.
+          </p>
+
+          <a href="#" class="btn">Read More</a>
+        </div>
+
+        <div class="box">
+          <img src="image/feature-img-3.png" />
+          <h3>Easy Payment Method</h3>
+
+          <p>
+            We accept major credits cards, debits card, PayPal, Mastercard ,
+            Easypaisa, Jazzcash or bank card. Whatever customers feel easy to
+            pay.
+          </p>
+
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <!--Features section-->
+
+    <!--Products section-->
+    <section class="products" id="products">
+      <h1 class="heading">Our <span>Products</span></h1>
+
+      <div class="product-slider">
+        <div class="wrapper">
+          <div class="box">
+            <img src="image/product-1.png" />
+            <h1>Fresh Orange</h1>
+            <div class="price">Rs.100/- - 150/-</div>
+            <div class="stars">
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star-half"></i>
+            </div>
+            <a href="" class="btn">Add To Cart</a>
+          </div>
+
+          <div class="box">
+            <img src="image/product-2.png" />
+            <h1>Fresh Onion</h1>
+            <div class="price">Rs.200/- - 300/-</div>
+            <div class="stars">
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star-half"></i>
+            </div>
+
+            <a href="" class="btn">Add To Cart</a>
+          </div>
+
+          <div class="box">
+            <img src="image/product-3.png" />
+            <h1>Fresh Meat</h1>
+            <div class="price">Rs.700/- - 1000/-</div>
+            <div class="stars">
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star-half"></i>
+            </div>
+            <a href="" class="btn">Add To Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-slider">
+        <div class="wrapper">
+          <div class="box">
+            <img src="image/product-5.png" />
+            <h1>Fresh Potato</h1>
+            <div class="price">Rs.50/- - 100/-</div>
+            <div class="stars">
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star-half"></i>
+            </div>
+
+            <a href="" class="btn">Add To Cart</a>
+          </div>
+
+          <div class="box">
+            <img src="image/product-6.png" />
+            <h1>Fresh Avocado</h1>
+            <div class="price">Rs.300/- - 400/-</div>
+            <div class="stars">
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star-half"></i>
+            </div>
+            <a href="" class="btn">Add To Cart</a>
+          </div>
+
+          <div class="box">
+            <img src="image/product-7.png" />
+            <h1>Fresh Carrot</h1>
+            <div class="price">Rs.20/- - 50/-</div>
+            <div class="stars">
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star-half"></i>
+            </div>
+
+            <a href="" class="btn">Add To Cart</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Products section-->
+
+    <!--Categories section-->
+
+    <section class="categories" id="categories">
+      <h1 class="heading">Product <span>Categories</span></h1>
+
+      <div class="box-container">
+        <div class="box">
+          <img src="image/cat-1.png" />
+          <h3>Vegetables</h3>
+          <p>Upto 45% Off</p>
+          <a href="#" class="btn">Shop Now</a>
+        </div>
+
+        <div class="box">
+          <img src="image/cat-2.png" />
+          <h3>Fresh fruits</h3>
+          <p>Upto 45% Off</p>
+          <a href="#" class="btn">Shop Now</a>
+        </div>
+
+        <div class="box">
+          <img src="image/cat-3.png" />
+          <h3>Dairy Products</h3>
+          <p>Upto 45% Off</p>
+          <a href="#" class="btn">Shop Now</a>
+        </div>
+
+        <div class="box">
+          <img src="image/cat-4.png" />
+          <h3>Fresh Meat</h3>
+          <p>Upto 45% Off</p>
+          <a href="#" class="btn">Shop Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!--Categories section-->
+
+    <!--Customer reveiw-->
+
+    <section class="reviews" id="review">
+      <h1 class="heading">Customer's <span>Review</span></h1>
+
+      <div class="box-container">
+        <div class="box">
+          <img src="image/pic-3.png" />
+
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. facere
+            temporibus.
+          </p>
+          <h3>Demon Moraity</h3>
+          <div class="stars">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half"></i>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="image/pic-1.png" />
+
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. facere
+            temporibus provident.
+          </p>
+          <h3>John Abraham</h3>
+          <div class="stars">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half"></i>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="image/pic-2.png" />
+
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. facere
+            temporibus provident.
+          </p>
+          <h3>Miss Laila</h3>
+          <div class="stars">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half"></i>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="image/pic-4.png" />
+
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. facere
+            temporibus provident.
+          </p>
+          <h3>Queen Huram</h3>
+          <div class="stars">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Customer reveiw-->
+
+    <!-- Blogs -->
+
+    <section class="blogs" id="blogs">
+      <h1 class="heading">Our <span>Blogs</span></h1>
+
+      <div class="box-container">
+        <div class="box">
+          <img src="image/blog-1.jpg" />
+          <div class="content">
+            <div class="icons">
+              <a href="#"><i class="fa fa-user"></i> By User</a>
+              <a href="#"><i class="fa fa-calendar"></i> 17th Sep 2024</a>
+            </div>
+            <h3>Fresh And Organic Vegetables And Fruits</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. facere
+              temporibus.
+            </p>
+            <a href="#" class="btn">Read More</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="image/blog-2.jpg" />
+          <div class="content">
+            <div class="icons">
+              <a href="#"><i class="fa fa-user"></i> By User</a>
+              <a href="#"><i class="fa fa-calendar"></i> 17th Sep 2024</a>
+            </div>
+            <h3>Fresh And Organic Vegetables And Fruits</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. facere
+              temporibus.
+            </p>
+            <a href="#" class="btn">Read More</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="image/blog-3.jpg" />
+          <div class="content">
+            <div class="icons">
+              <a href="#"><i class="fa fa-user"></i> By User</a>
+              <a href="#"><i class="fa fa-calendar"></i> 17th Sep 2024</a>
+            </div>
+            <h3>Fresh And Organic Vegetables And Fruits</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. facere
+              temporibus.
+            </p>
+            <a href="#" class="btn">Read More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blogs -->
+
+    <!-- footer -->
+
+    <section class="footer">
+      <div class="box-container">
+        <div class="box">
+          <h3>Groco <i class="fa fa-shopping-basket"></i></h3>
+          <p>
+            Feel Free To Follow Us On Social Media Handlers All The Links Are
+            Given Below.
+          </p>
+
+          <div class="share">
+            <a href="#" class="fa fa-facebook"></a>
+            <a href="#" class="fa fa-twitter"></a>
+            <a href="#" class="fa fa-instagram"></a>
+            <a href="#" class="fa fa-linkedin"></a>
+          </div>
+        </div>
+
+        <div class="box">
+          <h3>Contact info</h3>
+          <a href="#" class="links">
+            <i class="fa fa-phone"></i> +92 3027298919</a
+          >
+          <a href="#" class="links">
+            <i class="fa fa-phone"></i> +92 3274704639</a
+          >
+          <a href="#" class="links">
+            <i class="fa fa-envelope"></i> komalraza401@gmail.com</a
+          >
+          <a href="#" class="links">
+            <i class="fa fa-map-marker"></i> T.T.Singh, Pakistan</a
+          >
+        </div>
+
+        <div class="box">
+          <h3>Quick Links</h3>
+          <a href="#" class="links"> <i class="fa fa-arrow-right"></i> Home</a>
+          <a href="#" class="links">
+            <i class="fa fa-arrow-right"></i> Features</a
+          >
+          <a href="#" class="links">
+            <i class="fa fa-arrow-right"></i> Products</a
+          >
+          <a href="#" class="links">
+            <i class="fa fa-arrow-right"></i> Categories</a
+          >
+          <a href="#" class="links">
+            <i class="fa fa-arrow-right"></i> Reviews</a
+          >
+          <a href="#" class="links"> <i class="fa fa-arrow-right"></i> Blogs</a>
+        </div>
+
+        <div class="box">
+          <h3>News Letter</h3>
+          <p>Subscribe For Latest Updates</p>
+          <input type="email" placeholder="Your Email" class="email" />
+          <input type="submit" value="Subscribe" class="btn" />
+          <img src="image/payment.png" class="payment-img" />
+        </div>
+      </div>
+
+      <div class="credit">
+        Created By <span>Komal Raza </span> | All Right Reserverd
+      </div>
+    </section>
+
+    <!-- footer -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
